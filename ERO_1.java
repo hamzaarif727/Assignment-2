@@ -1,11 +1,10 @@
-package Practice;
 import java.util.Scanner;
 public class ERO_1 {
     public static void main() {
 
         Scanner read = new Scanner(System.in);
 
-        float[][] m = {{1, 0, 5, 1, 0, 0},
+        float[][] m = { {1, 0, 5, 1, 0, 0},
                         {9, 6, 4, 0, 1, 0},
                         {2, 8, 2, 0, 0, 1}};
 
@@ -16,19 +15,19 @@ public class ERO_1 {
             m[2][c] = m[2][c]- 2*m[0][c]; //R3-2R1
         }
         for(int c=0;c<6;c++){
-            m[1][c] = m[1][c] * 1/6; //R2 X 1/6
+            m[1][c] = m[1][c] * 1f/6f; //R2 X 1/6
         }
         for(int c=0;c<6;c++){
             m[2][c] = m[2][c]- 8*m[1][c]; //R3-8R2
         }
         for(int c=0;c<6;c++){
-            m[2][c] = m[2][c] * 3/140; //R3 X 3/140
+            m[2][c] = m[2][c] * 3f/140f; //R3 X 3/140
         }
         for(int c=0;c<6;c++){
             m[0][c] = m[0][c]- 5*m[2][c]; //R1-5R3
         }
         for(int c=0;c<6;c++){
-            m[1][c] = m[1][c] + (41/6) * m[2][c]; //R2 + 41/6 X R3
+            m[1][c] = m[1][c] + (41f/6f) * m[2][c]; //R2 + 41/6 X R3
         }
 
 
@@ -42,6 +41,7 @@ public class ERO_1 {
             System.out.println();
         }
         System.out.println();
+
         System.out.println("where, Inverse is ");
         for(int r=0;r<3;r++){
             for(int c=3;c<6;c++){
