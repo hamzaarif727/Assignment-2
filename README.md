@@ -1,2 +1,2 @@
-# Assignment-2
-Arrays &amp; Matrix specific WEEK
+# Practice Session Java 2
+Arrays & Matrix specific WEEK
